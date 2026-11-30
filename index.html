@@ -220,7 +220,7 @@
         "isPartOf": { "@id": "https://istvanszasz99.dev/#website" },
         "inLanguage": "en-US",
         "dateCreated": "2026-05-11",
-        "dateModified": "2026-11-23",
+        "dateModified": "2026-11-30",
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": ["#about", "#home", "#projects", "#contact"]
@@ -241,12 +241,33 @@
         "@type": "ItemList",
         "@id": "https://istvanszasz99.dev/#projects",
         "name": "Featured Projects by István Zoltán Szász",
-        "description": "A selection of web development and 3D development projects completed by István Zoltán Szász.",
-        "numberOfItems": 4,
+        "description": "A selection of software development, web development and 3D development projects completed by István Zoltán Szász.",
+        "numberOfItems": 5,
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Universal BIOS Editor for AMI Aptio",
+              "url": "https://github.com/istvanszasz99/Universal-BIOS-Editor-for-AMI-Aptio",
+              "codeRepository": "https://github.com/istvanszasz99/Universal-BIOS-Editor-for-AMI-Aptio",
+              "description": "A portable desktop app that reads a raw AMI Aptio firmware image, rebuilds its BIOS Setup menus from the image itself and shows them in the familiar AMI Setup look. Settings, including hidden ones, can be changed and saved to a new image that is verified byte by byte. Built with Rust for Windows, Linux and macOS.",
+              "creator": { "@id": "https://istvanszasz99.dev/#person" },
+              "programmingLanguage": "Rust",
+              "license": "https://opensource.org/licenses/MIT",
+              "keywords": "Rust, egui, UEFI, AMI Aptio, BIOS, Firmware, Cross-platform, Software Development",
+              "targetProduct": {
+                "@type": "SoftwareApplication",
+                "name": "Universal BIOS Editor for AMI Aptio",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Windows, Linux, macOS"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "item": {
               "@type": "WebSite",
               "name": "KaruTrade — Full-Stack Development",
@@ -259,7 +280,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "item": {
               "@type": "WebSite",
               "name": "solidfinances.hu — Frontend Development",
@@ -272,7 +293,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "item": {
               "@type": "WebSite",
               "name": "mindenegyseg.hu — Full-Stack Development",
@@ -285,7 +306,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "Simulation of the University Campus in 3D Environment",
@@ -589,6 +610,24 @@
 
       <section>
         <h2>Featured Projects</h2>
+        <article>
+          <h3>Universal BIOS Editor for AMI Aptio</h3>
+          <dl>
+            <dt>Category</dt>
+            <dd>Software Development</dd>
+            <dt>Repository</dt>
+            <dd><a href="https://github.com/istvanszasz99/Universal-BIOS-Editor-for-AMI-Aptio">GitHub</a></dd>
+            <dt>Technologies</dt>
+            <dd>Rust, egui, UEFI, AMI Aptio, Cross-platform</dd>
+            <dt>Description</dt>
+            <dd>
+              A portable desktop app that reads a raw AMI Aptio firmware image, rebuilds its BIOS Setup
+              menus from the image itself and shows them in the familiar AMI Setup look. Settings,
+              including hidden ones, can be changed and saved to a new image that is verified byte by
+              byte. Built with Rust for Windows, Linux and macOS.
+            </dd>
+          </dl>
+        </article>
         <article>
           <h3>KaruTrade — Full-Stack development from scratch to publish</h3>
           <dl>

@@ -234,6 +234,7 @@ export const hu: Translation = {
     liveSite: (title: string) => `${title} élő oldal`,
     techLabels: {
       "Responsive Design": "Reszponzív dizájn",
+      "Cross-platform": "Többplatformos",
     },
     items: {
       1: {
@@ -259,6 +260,12 @@ export const hu: Translation = {
         categories: ["Webfejlesztés", "Szoftverfejlesztés"],
         description:
           "Piactér gyűjthető Discord Bot kártyák cseréjéhez Discord felhasználók között. Cloudflare Workers-en futó Next.js weboldal D1 adatbázissal, valamint egy discord.js bot, amely meghirdeti a kártyákat, értesítéseket küld és ellenőrzi a cseréket.",
+      },
+      5: {
+        title: "Universal BIOS Editor for AMI Aptio",
+        categories: ["Szoftverfejlesztés"],
+        description:
+          "Hordozható asztali alkalmazás, amely beolvas egy nyers AMI Aptio firmware-képfájlt, magából a képfájlból újraépíti a BIOS Setup menüit, és az ismerős AMI Setup kinézetben jeleníti meg őket. A beállítások, a rejtettek is, módosíthatók és egy új, bájtról bájtra ellenőrzött képfájlba menthetők. Rust nyelven készült Windowsra, Linuxra és macOS-re.",
       },
     },
   },

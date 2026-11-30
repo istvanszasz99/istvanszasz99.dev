@@ -9,6 +9,15 @@ import { en } from "../i18n/en";
 
 const projects = [
   {
+    id: 5,
+    tech: ["Rust", "egui", "UEFI", "AMI Aptio", "Cross-platform"],
+    image: "./image/ubefaa.webp",
+    color: "#00ffcc",
+    colorLight: "#00705c",
+    github: "https://github.com/istvanszasz99/Universal-BIOS-Editor-for-AMI-Aptio",
+    live: "",
+  },
+  {
     id: 4,
     tech: [
       "Next.js",

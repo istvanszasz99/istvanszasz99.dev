@@ -43,6 +43,7 @@ István has developed full-stack applications through academic, certificate-base
 
 ## Projects
 
+- [Universal BIOS Editor for AMI Aptio](https://github.com/istvanszasz99/Universal-BIOS-Editor-for-AMI-Aptio): Portable Rust desktop app for Windows, Linux and macOS that reads a raw AMI Aptio firmware image, rebuilds its BIOS Setup menus in the AMI Setup look, and saves edited settings, including hidden ones, to a new byte-by-byte verified image
 - [KaruTrade](https://karutrade.app): Full-stack project built from scratch to publish, a marketplace for trading collectible Discord Bot cards between Discord users; a Next.js website on Cloudflare Workers with a D1 database, and a discord.js bot that lists cards, sends notifications and verifies trades
 - [solidfinances.hu](https://solidfinances.hu): Frontend development at MolnarCodes for a Hungarian financial services website, built with React and Tailwind CSS and optimised for performance and all screen sizes
 - [mindenegyseg.hu](https://mindenegyseg.hu): Full-stack development at MolnarCodes for a Hungarian website, built with Next.js, Tailwind CSS, GSAP and shadcn/ui

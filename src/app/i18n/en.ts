@@ -234,6 +234,7 @@ export const en = {
     liveSite: (title: string) => `${title} live site`,
     techLabels: {
       "Responsive Design": "Responsive Design",
+      "Cross-platform": "Cross-platform",
     } as Record<string, string>,
     items: {
       1: {
@@ -259,6 +260,12 @@ export const en = {
         categories: ["Web Development", "Software Development"],
         description:
           "A marketplace for trading collectible Discord Bot cards between Discord users. A Next.js website on Cloudflare Workers with a D1 database, and a discord.js bot that lists cards, sends notifications and verifies trades.",
+      },
+      5: {
+        title: "Universal BIOS Editor for AMI Aptio",
+        categories: ["Software Development"],
+        description:
+          "A portable desktop app that reads a raw AMI Aptio firmware image, rebuilds its BIOS Setup menus from the image itself and shows them in the familiar AMI Setup look. Settings, including hidden ones, can be changed and saved to a new image that is verified byte by byte. Built with Rust for Windows, Linux and macOS.",
       },
     },
   },
